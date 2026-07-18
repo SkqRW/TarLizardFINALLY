@@ -14,18 +14,31 @@ public static class LizardHooks
         LizardBreedParams breedParams;
         if (type == CreatureTemplateType.TestLizard)
         {
+            // important initialize a object to those variables.
             temp = orig(type, lizardAncestor, pinkTemplate, blueTemplate, greenTemplate);
             breedParams = (temp.breedParameters as LizardBreedParams)!;
+
+            // From here, you can experiment with any value you want
+            // Also you can erase line if you want that attribute relay as a default lizard
+            // Look at the game class for more details.
+
             temp.type = type;
             temp.name = "TestLizard";
             breedParams.template = type;
+
+            // Core movement
             breedParams.baseSpeed = 4.2f;
+            breedParams.baseSpeedMultiplier = new(1f, 1f, 1f, 1f);
             breedParams.terrainSpeeds[1] = new(1f, 1f, 1f, 1f);
             breedParams.terrainSpeeds[3] = new(1f, 1f, 1f, 1f);
             breedParams.terrainSpeeds[4] = new(1f, 1f, 1f, 1f);
             breedParams.terrainSpeeds[5] = new(.1f, 1f, 1f, 1f);
             breedParams.terrainSpeeds[6] = new(.1f, 1f, 1f, 1f);
+
+            // Bite / combat
             breedParams.standardColor = new(.5f, .5f, .5f);
+            breedParams.biteDamage = 1f;
+            breedParams.biteDamageChance = .2f;
             breedParams.biteDelay = 2;
             breedParams.biteInFront = 20f;
             breedParams.biteRadBonus = 20f;
@@ -33,22 +46,29 @@ public static class LizardHooks
             breedParams.biteChance = .9f;
             breedParams.attemptBiteRadius = 120f;
             breedParams.getFreeBiteChance = 1f;
-            breedParams.biteDamage = 1f;
-            breedParams.biteDamageChance = .2f;
             breedParams.toughness = 2f;
             breedParams.stunToughness = 4f;
+
+            // Body
             breedParams.regainFootingCounter = 1;
             breedParams.bodyMass = 2f;
             breedParams.bodySizeFac = 1f;
+            breedParams.bodyLengthFac = 1f;
+            breedParams.bodyRadFac = 1f;
+            breedParams.pullDownFac = 1f;
             breedParams.floorLeverage = 8f;
             breedParams.maxMusclePower = 12f;
             breedParams.wiggleSpeed = .8f;
             breedParams.wiggleDelay = 20;
             breedParams.bodyStiffnes = .4f;
+
+            // Survival / behavior
             breedParams.swimSpeed = 1f;
             breedParams.idleCounterSubtractWhenCloseToIdlePos = 10;
             breedParams.danger = .5f;
             breedParams.aggressionCurveExponent = .7f;
+
+            // Head / vision
             breedParams.headShieldAngle = 160f;
             temp.visualRadius = 2300f;
             temp.waterVision = .7f;
@@ -56,6 +76,8 @@ public static class LizardHooks
             breedParams.perfectVisionAngle = Mathf.Lerp(1f, -1f, 4f / 9f);
             breedParams.periferalVisionAngle = Mathf.Lerp(1f, -1f, 7f / 9f);
             breedParams.biteDominance = 1f;
+
+            // Legs / tail
             breedParams.limbSize = 2.9f;
             breedParams.stepLength = 1f;
             breedParams.liftFeet = .3f;
@@ -73,6 +95,8 @@ public static class LizardHooks
             breedParams.tailLengthFactor = .8f;
             breedParams.tailColorationStart = .9f;
             breedParams.tailColorationExponent = 8f;
+
+            // Jaw / look focus / misc
             breedParams.headSize = 1f;
             breedParams.neckStiffness = .37f;
             breedParams.jawOpenAngle = 150f;
@@ -81,6 +105,31 @@ public static class LizardHooks
             breedParams.headGraphics = new int[5];
             breedParams.framesBetweenLookFocusChange = 20;
             breedParams.tamingDifficulty = 3f;
+
+            // Lounge / tongue
+            breedParams.canExitLounge = false;
+            breedParams.canExitLoungeWarmUp = false;
+            breedParams.findLoungeDirection = 0f;
+            breedParams.loungeDistance = 0f;
+            breedParams.preLoungeCrouch = 0;
+            breedParams.preLoungeCrouchMovement = 0f;
+            breedParams.loungeSpeed = 0f;
+            breedParams.loungePropulsionFrames = 0;
+            breedParams.loungeMaximumFrames = 0;
+            breedParams.loungeJumpyness = 0f;
+            breedParams.loungeDelay = 0;
+            breedParams.riskOfDoubleLoungeDelay = 0f;
+            breedParams.postLoungeStun = 0;
+            breedParams.loungeTendensy = 0f;
+            breedParams.shakePrey = 0;
+            breedParams.limbThickness = 1f;
+            breedParams.tongue = false;
+            breedParams.tongueAttackRange = 0f;
+            breedParams.tongueWarmUp = 0;
+            breedParams.tongueSegments = 0;
+            breedParams.tongueChance = 0f;
+
+            // Creature template overrides
             temp.movementBasedVision = .3f;
             temp.waterPathingResistance = 3f;
             temp.dangerousToPlayer = breedParams.danger;

@@ -13,12 +13,21 @@ sealed class TestLizardCritob : Critob
     {
         // the icon of your lizard
         Icon = new SimpleIcon("Kill_Standard_Lizard", Color.grey);
-        // stuff (i don't know what it is)
+        
+        // For more info, is recomendated to look into the fisobs github code. More documented
+        /// The performance cost associated with the creature while it's loaded.
+        /// A value of 10 is the default, and the minimum. 
+        /// lizards use 50
         LoadedPerformanceCost = 50f;
         SandboxPerformanceCost = new(.25f, .25f);
-        // unlock stuff
-        RegisterUnlock(KillScore.Configurable(1), SandboxUnlockID.TestLizard);
+
+
+        // unlock stuff in the sandbox.
+        // the parent indicate which unlocks in story are required to unlock this one. 
+        // If you want it to be unlocked by default, set the parent to MultiplayerUnlocks.SandboxUnlockID.Slugcat
+        RegisterUnlock(KillScore.Configurable(1), SandboxUnlockID.TestLizard, parent: MultiplayerUnlocks.SandboxUnlockID.Slugcat, data: 0);
     }
+
 
     // change this if you want, it's the score you get for killing your lizard in expedition
     public override int ExpeditionScore() => 1;
