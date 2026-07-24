@@ -25,7 +25,7 @@ sealed class Plugin : BaseUnityPlugin
         
         // this registers the lizard ingame
         On.RainWorld.OnModsInit += OnModsInit;
-        Content.Register(new TestLizardCritob());
+        Content.Register(new TarLizardCritob());
     }
 
     private void OnModsInit(On.RainWorld.orig_OnModsInit orig, RainWorld self)

@@ -5,14 +5,14 @@ public class Enums
 {
     public class CreatureTemplateType
     {
-        // change TestLizard to your lizard's name
-        public static CreatureTemplate.Type TestLizard = new(nameof(TestLizard), true);
+        // change TarLizard to your lizard's name
+        public static CreatureTemplate.Type TarLizard = new(nameof(TarLizard), true);
         public void UnregisterValues()
         {
-            if (TestLizard != null)
+            if (TarLizard != null)
             {
-                TestLizard.Unregister();
-                TestLizard = null;
+                TarLizard.Unregister();
+                TarLizard = null;
             }
         }
     }
@@ -20,14 +20,14 @@ public class Enums
     public class SandboxUnlockID
     {
         // same as above
-        public static MultiplayerUnlocks.SandboxUnlockID TestLizard = new(nameof(TestLizard), true);
+        public static MultiplayerUnlocks.SandboxUnlockID TarLizard = new(nameof(TarLizard), true);
 
         public void UnregisterValues()
         {
-            if (TestLizard != null)
+            if (TarLizard != null)
             {
-                TestLizard.Unregister();
-                TestLizard = null;
+                TarLizard.Unregister();
+                TarLizard = null;
             }
         }
     }
