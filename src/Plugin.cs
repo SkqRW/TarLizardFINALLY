@@ -3,6 +3,7 @@ using BepInEx;
 using BepInEx.Logging;
 using Fisobs.Core;
 using System.Security.Permissions;
+using UnityEngine;
 
 // Allows access to private members (thanks mod template, i would have forgotten this)
 #pragma warning disable CS0618
@@ -21,10 +22,9 @@ sealed class Plugin : BaseUnityPlugin
     public void OnEnable()
     {
         Logger = base.Logger;
-        On.RainWorld.OnModsInit += OnModsInit;
-        On.LizardBreeds.BreedTemplate_Type_CreatureTemplate_CreatureTemplate_CreatureTemplate_CreatureTemplate += On_LizardBreeds_BreedTemplate_Type_CreatureTemplate_CreatureTemplate_CreatureTemplate_CreatureTemplate;
-        On.LizardVoice.GetMyVoiceTrigger += On_LizardVoice_GetMyVoiceTrigger;
+        
         // this registers the lizard ingame
+        On.RainWorld.OnModsInit += OnModsInit;
         Content.Register(new TestLizardCritob());
     }
 
@@ -35,7 +35,46 @@ sealed class Plugin : BaseUnityPlugin
         if (IsInit) return;
         IsInit = true;
 
+
+        On.LizardBreeds.BreedTemplate_Type_CreatureTemplate_CreatureTemplate_CreatureTemplate_CreatureTemplate += On_LizardBreeds_BreedTemplate_Type_CreatureTemplate_CreatureTemplate_CreatureTemplate_CreatureTemplate;
+        On.LizardVoice.GetMyVoiceTrigger += On_LizardVoice_GetMyVoiceTrigger;
+        LoadResources();
+
         // Initialize assets, your mod config, and anything that uses RainWorld here (thanks mod template)
         Logger.LogDebug("Hello world!");
+    }
+
+
+
+    private void LoadResources()
+    {
+        Logger.LogInfo("Loading atlases...");
+
+        try
+        {
+            Futile.atlasManager.LoadAtlas("atlases/TarLizardHead0.0");
+            Futile.atlasManager.LoadAtlas("atlases/TarLizardHead0.1");
+            Futile.atlasManager.LoadAtlas("atlases/TarLizardHead0.2");
+            Futile.atlasManager.LoadAtlas("atlases/TarLizardHead1.0");
+            Futile.atlasManager.LoadAtlas("atlases/TarLizardHead1.1");
+            Futile.atlasManager.LoadAtlas("atlases/TarLizardHead1.2");
+            Futile.atlasManager.LoadAtlas("atlases/TarLizardHead2.0");
+            Futile.atlasManager.LoadAtlas("atlases/TarLizardHead2.1");
+            Futile.atlasManager.LoadAtlas("atlases/TarLizardHead2.2");
+            Futile.atlasManager.LoadAtlas("atlases/TarLizardHead3.0");
+            Futile.atlasManager.LoadAtlas("atlases/TarLizardHead3.1");
+            Futile.atlasManager.LoadAtlas("atlases/TarLizardHead3.2");
+            
+
+            UnityEngine.Debug.Log("Tar Lizard: Loaded Atlases");    
+            Logger.LogDebug("Tar Lizard: Loaded Atlases");
+
+        
+        }
+        catch (System.Exception e)
+        {
+            Logger.LogError("Failed to load tarlizard atlas and register!");
+            Logger.LogError(e.ToString());
+        }
     }
 }

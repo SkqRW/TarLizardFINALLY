@@ -6,6 +6,9 @@ namespace LizardTemplate.Lizards;
 
 sealed class TestLizard : Lizard
 {
+    
+    public static Color LizMainColor = new Color(0.8f, 0.48f, 0.13f); // yello-bronwn, if i remeber rigth 
+    
     // registers the color and rot module for your lizard
     public TestLizard(AbstractCreature abstractCreature, World world) : base(abstractCreature, world)
     {

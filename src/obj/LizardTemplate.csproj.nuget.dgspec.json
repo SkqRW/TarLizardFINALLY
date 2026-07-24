@@ -1,31 +1,25 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\echoi\\OneDrive\\Documentos\\EchosLizardTemplate\\src\\LizardTemplate.csproj": {}
+    "C:\\Users\\felip\\OneDrive\\Escritorio\\Proyectos\\RWmods\\TarLiz\\src\\LizardTemplate.csproj": {}
   },
   "projects": {
-    "C:\\Users\\echoi\\OneDrive\\Documentos\\EchosLizardTemplate\\src\\LizardTemplate.csproj": {
+    "C:\\Users\\felip\\OneDrive\\Escritorio\\Proyectos\\RWmods\\TarLiz\\src\\LizardTemplate.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\echoi\\OneDrive\\Documentos\\EchosLizardTemplate\\src\\LizardTemplate.csproj",
+        "projectUniqueName": "C:\\Users\\felip\\OneDrive\\Escritorio\\Proyectos\\RWmods\\TarLiz\\src\\LizardTemplate.csproj",
         "projectName": "LizardTemplate",
-        "projectPath": "C:\\Users\\echoi\\OneDrive\\Documentos\\EchosLizardTemplate\\src\\LizardTemplate.csproj",
-        "packagesPath": "C:\\Users\\echoi\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\echoi\\OneDrive\\Documentos\\EchosLizardTemplate\\src\\obj\\",
+        "projectPath": "C:\\Users\\felip\\OneDrive\\Escritorio\\Proyectos\\RWmods\\TarLiz\\src\\LizardTemplate.csproj",
+        "packagesPath": "C:\\Users\\felip\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\felip\\OneDrive\\Escritorio\\Proyectos\\RWmods\\TarLiz\\src\\obj\\",
         "projectStyle": "PackageReference",
-        "fallbackFolders": [
-          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
-        ],
         "configFilePaths": [
-          "C:\\Users\\echoi\\AppData\\Roaming\\NuGet\\NuGet.Config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+          "C:\\Users\\felip\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net48"
         ],
         "sources": {
-          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -44,12 +38,20 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "9.0.300"
+        "SdkAnalysisLevel": "9.0.100"
       },
       "frameworks": {
         "net48": {
           "targetAlias": "net48",
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.300\\RuntimeIdentifierGraph.json"
+          "dependencies": {
+            "Microsoft.NETFramework.ReferenceAssemblies": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[1.0.3, )",
+              "autoReferenced": true
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.101\\RuntimeIdentifierGraph.json"
         }
       }
     }

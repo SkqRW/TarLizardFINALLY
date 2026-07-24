@@ -8,3 +8,12 @@ C:\Users\echoi\OneDrive\Documentos\EchosLizardTemplate\src\obj\Debug\LizardTempl
 C:\Users\echoi\OneDrive\Documentos\EchosLizardTemplate\src\obj\Debug\LizardTe.8679ADAC.Up2Date
 C:\Users\echoi\OneDrive\Documentos\EchosLizardTemplate\src\obj\Debug\LizardTemplate.dll
 C:\Users\echoi\OneDrive\Documentos\EchosLizardTemplate\src\obj\Debug\LizardTemplate.pdb
+C:\Users\felip\OneDrive\Escritorio\Proyectos\RWmods\TarLiz\TarLiz\newest\plugins\LizardTemplate.dll
+C:\Users\felip\OneDrive\Escritorio\Proyectos\RWmods\TarLiz\TarLiz\newest\plugins\LizardTemplate.pdb
+C:\Users\felip\OneDrive\Escritorio\Proyectos\RWmods\TarLiz\src\obj\Debug\LizardTemplate.csproj.AssemblyReference.cache
+C:\Users\felip\OneDrive\Escritorio\Proyectos\RWmods\TarLiz\src\obj\Debug\LizardTemplate.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\felip\OneDrive\Escritorio\Proyectos\RWmods\TarLiz\src\obj\Debug\LizardTemplate.AssemblyInfoInputs.cache
+C:\Users\felip\OneDrive\Escritorio\Proyectos\RWmods\TarLiz\src\obj\Debug\LizardTemplate.AssemblyInfo.cs
+C:\Users\felip\OneDrive\Escritorio\Proyectos\RWmods\TarLiz\src\obj\Debug\LizardTemplate.csproj.CoreCompileInputs.cache
+C:\Users\felip\OneDrive\Escritorio\Proyectos\RWmods\TarLiz\src\obj\Debug\LizardTemplate.dll
+C:\Users\felip\OneDrive\Escritorio\Proyectos\RWmods\TarLiz\src\obj\Debug\LizardTemplate.pdb
