@@ -2,6 +2,7 @@
 using BepInEx;
 using BepInEx.Logging;
 using Fisobs.Core;
+using SpitBlackMold;
 using System.Security.Permissions;
 using UnityEngine;
 
@@ -13,7 +14,7 @@ using UnityEngine;
 namespace LizardTemplate;
 
 // don't remove any of this, but put additional hooks as needed (not for lizards, those are handled in LizardHooks.cs)
-[BepInPlugin("com.author.lizardtemplate", "Lizard Template", "0.1.0"), BepInDependency("io.github.dual.fisobs")]
+[BepInPlugin("seko.tarlizz", "Tar lizard", "0.2.0"), BepInDependency("io.github.dual.fisobs")]
 sealed class Plugin : BaseUnityPlugin
 {
     public static new ManualLogSource Logger;
@@ -26,6 +27,7 @@ sealed class Plugin : BaseUnityPlugin
         // this registers the lizard ingame
         On.RainWorld.OnModsInit += OnModsInit;
         Content.Register(new TarLizardCritob());
+
     }
 
     private void OnModsInit(On.RainWorld.orig_OnModsInit orig, RainWorld self)
@@ -35,6 +37,7 @@ sealed class Plugin : BaseUnityPlugin
         if (IsInit) return;
         IsInit = true;
 
+        BlackMoldHooks.Init();
 
         On.LizardBreeds.BreedTemplate_Type_CreatureTemplate_CreatureTemplate_CreatureTemplate_CreatureTemplate += On_LizardBreeds_BreedTemplate_Type_CreatureTemplate_CreatureTemplate_CreatureTemplate_CreatureTemplate;
         On.LizardVoice.GetMyVoiceTrigger += On_LizardVoice_GetMyVoiceTrigger;
