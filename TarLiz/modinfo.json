@@ -1,0 +1,11 @@
+﻿{
+  "id": "seko.tarlizz",
+  "name": "Tar lizard",
+  "version": "0.2.0",
+  "authors": "seko, ethan full name",
+  "description": "Doing the lizard i haved to",
+  "tags": ["Creatures"],
+  "requirements": ["fisobs"],
+  "requirements_names": ["Fisobs"],
+  "checksum_override_version": false
+}

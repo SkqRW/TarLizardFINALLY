@@ -1,0 +1,32 @@
+{
+	"frames": {
+		"TarLizardHead3.0.png": {
+			"frame": {
+				"x": 0,
+				"y": 0,
+				"w": 24,
+				"h": 40
+			},
+			"rotated": false,
+			"trimmed": false,
+			"sourceSize": {
+				"w": 24,
+				"h": 40
+			},
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 24,
+				"h": 40
+			}
+		}
+	},
+	"meta": {
+		"app": "https://goofybox-studios.github.io/tools/texture_packer",
+		"image": "TarLizardHead3.0",
+		"size": {
+			"w": 24,
+			"h": 40
+		}
+	}
+}
